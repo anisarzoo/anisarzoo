@@ -15,7 +15,7 @@
 
 I build fast, low-clutter apps across **Android** and the **web** — focused on responsive UI, clean architecture, real-time data, and zero bloat.
 
-- **Open-source Android:** [OpenChart](https://github.com/anisarzoo/OpenChart) (Rust JNI + Jetpack Compose), [StudyMap](https://github.com/anisarzoo/StudyMap) (Flutter), [DoomLess](https://github.com/anisarzoo/DoomLess) (Flutter), [tinytv](https://github.com/anisarzoo/tinytv) (Flutter / PWA)
+- **Open-source Android:** [OpenChart](https://github.com/anisarzoo/OpenChart) (Rust JNI + Jetpack Compose), [StudyMap](https://github.com/anisarzoo/StudyMap) (Flutter), [DoomLess](https://github.com/anisarzoo/DoomLess) (Flutter)
 - **Web Platform:** Founder & developer of [TypingTestGo](https://typingtestgo.com) — fast typing analytics with real-time rankings and anti-cheat checks
 
 ---
@@ -56,10 +56,6 @@ I build fast, low-clutter apps across **Android** and the **web** — focused on
 ### [DoomLess](https://github.com/anisarzoo/DoomLess) — Digital Sleep-Readiness Companion
 > **Stack:** Flutter · Dart · Android
 - Gradually softens phone usage before bedtime without abrupt lockouts or guilt-driven notifications.
-
-### [tinytv](https://github.com/anisarzoo/tinytv) — Lightweight IPTV Streaming App
-> **Stack:** Flutter / Dart · PWA · HLS Streaming
-- Clean IPTV streaming app with channel filtering, favorites, offline install, and minimal overhead ([Web app](https://tinytv.netlify.app/)).
 
 ---
 
