@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0"><strong>OpenChart v1.0.0</strong></a> &nbsp;·&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=in.caxi.rider"><strong>Caxi (Google Play)</strong></a> &nbsp;·&nbsp;
+  <a href="https://caxi.in"><strong>Caxi</strong></a> &nbsp;·&nbsp;
   <a href="https://typingtestgo.com"><strong>TypingTestGo</strong></a> &nbsp;·&nbsp;
   <a href="mailto:fyarzoo@gmail.com">fyarzoo@gmail.com</a>
 </p>
@@ -46,12 +46,12 @@ I build fast, low-clutter apps across **Android** and the **web** — focused on
 - Built on the pure-Rust market & chart-axis crates from [DegenView](https://github.com/degenview/degenview).
 - [Download v1.0.0 APK](https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0)
 
-### Caxi — Multi-App Ride-Hailing & Fleet Platform · `Google Play`
+### [Caxi](https://caxi.in) — Multi-App Ride-Hailing & Fleet Platform · `Google Play`
 > **Stack:** Flutter · Dart · Firebase (Firestore / RTDB / Cloud Functions) · Web
-- End-to-end mobility ecosystem live on Google Play across three companion apps:
-  - **[Caxi](https://play.google.com/store/apps/details?id=in.caxi.rider)** — rider app for bike, auto, cab, intercity, outstation, rentals & parcel delivery
-  - **[Caxi Partner](https://play.google.com/store/apps/details?id=in.caxi.partner)** — driver app with ride dispatch, B2B marketplace, earnings tracker & payouts
-  - **[Caxi Fleet](https://play.google.com/store/apps/details?id=in.caxi.fleet)** — fleet dashboard for live tracking, driver assignments & document compliance
+- End-to-end mobility ecosystem ([caxi.in](https://caxi.in)) live on Google Play across three companion apps:
+  - **[Caxi](https://play.google.com/store/apps/details?id=com.caxi.app)** — rider app for bike, auto, cab, intercity, outstation, rentals & parcel delivery
+  - **[Caxi Partner](https://play.google.com/store/apps/details?id=com.caxi.partner)** — driver app with ride dispatch, B2B marketplace, earnings tracker & payouts
+  - **[Caxi Fleet](https://play.google.com/store/apps/details?id=com.caxi.fleet)** — fleet dashboard for live tracking, driver assignments & document compliance
 
 ### [TypingTestGo](https://typingtestgo.com) — Typing Speed & Analytics Platform
 > **Stack:** Astro · Vanilla JavaScript · Netlify Serverless · Firebase Realtime DB
