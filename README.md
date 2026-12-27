@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0"><strong>OpenChart v1.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=in.caxi.rider"><strong>Caxi (Google Play)</strong></a> &nbsp;·&nbsp;
   <a href="https://typingtestgo.com"><strong>TypingTestGo</strong></a> &nbsp;·&nbsp;
   <a href="mailto:fyarzoo@gmail.com">fyarzoo@gmail.com</a>
 </p>
@@ -17,7 +18,7 @@
 I build fast, low-clutter apps across **Android** and the **web** — focused on responsive UI, clean architecture, real-time data, and zero bloat.
 
 - **Open-source Android:** [OpenChart](https://github.com/anisarzoo/OpenChart) (Rust JNI + Jetpack Compose), [StudyMap](https://github.com/anisarzoo/StudyMap) (Flutter), [DoomLess](https://github.com/anisarzoo/DoomLess) (Flutter)
-- **Web Platform:** Founder & developer of [TypingTestGo](https://typingtestgo.com) — fast typing analytics with real-time rankings and anti-cheat checks
+- **Production Products:** **Caxi** (3-app ride-hailing & fleet platform live on Google Play) & [TypingTestGo](https://typingtestgo.com) (global typing analytics web platform)
 
 ---
 
@@ -44,6 +45,13 @@ I build fast, low-clutter apps across **Android** and the **web** — focused on
 - **2-chart Split View** (landscape & portrait with synced crosshair + live updates), **25 drawing tools** with OHLC magnet, **live Binance Spot/Futures WebSocket watchlists**, Bar Replay, Compare overlay, PNG snapshots, closed-bar notifications, and Keystore-encrypted optional API keys.
 - Built on the pure-Rust market & chart-axis crates from [DegenView](https://github.com/degenview/degenview).
 - [Download v1.0.0 APK](https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0)
+
+### Caxi — Multi-App Ride-Hailing & Fleet Platform · `Google Play`
+> **Stack:** Flutter · Dart · Firebase (Firestore / RTDB / Cloud Functions) · Web
+- End-to-end mobility ecosystem live on Google Play across three companion apps:
+  - **[Caxi](https://play.google.com/store/apps/details?id=in.caxi.rider)** — rider app for bike, auto, cab, intercity, outstation, rentals & parcel delivery
+  - **[Caxi Partner](https://play.google.com/store/apps/details?id=in.caxi.partner)** — driver app with ride dispatch, B2B marketplace, earnings tracker & payouts
+  - **[Caxi Fleet](https://play.google.com/store/apps/details?id=in.caxi.fleet)** — fleet dashboard for live tracking, driver assignments & document compliance
 
 ### [TypingTestGo](https://typingtestgo.com) — Typing Speed & Analytics Platform
 > **Stack:** Astro · Vanilla JavaScript · Netlify Serverless · Firebase Realtime DB
