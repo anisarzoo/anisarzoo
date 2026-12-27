@@ -5,7 +5,7 @@
 **Building open-source mobile & web software — Rust, Kotlin / Jetpack Compose, Flutter & JavaScript.**
 
 <p>
-  <a href="https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0"><strong>OpenChart v1.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/anisarzoo/OpenChart"><strong>OpenChart</strong></a> &nbsp;·&nbsp;
   <a href="https://caxi.in"><strong>Caxi</strong></a> &nbsp;·&nbsp;
   <a href="https://typingtestgo.com"><strong>TypingTestGo</strong></a> &nbsp;·&nbsp;
   <a href="mailto:fyarzoo@gmail.com">fyarzoo@gmail.com</a>
@@ -44,7 +44,7 @@ I build fast, low-clutter apps across **Android** and the **web** — focused on
 - Open-source charting for crypto, stocks, forex, indices, and prediction markets — no account, no ads, zero tracking.
 - **2-chart Split View** (landscape & portrait with synced crosshair + live updates), **25 drawing tools** with OHLC magnet, **live Binance Spot/Futures WebSocket watchlists**, Bar Replay, Compare overlay, PNG snapshots, closed-bar notifications, and Keystore-encrypted optional API keys.
 - Built on the pure-Rust market & chart-axis crates from [DegenView](https://github.com/degenview/degenview).
-- [Download v1.0.0 APK](https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0)
+- [Download latest APK](https://github.com/anisarzoo/OpenChart/releases/latest)
 
 ### [Caxi](https://caxi.in) — Multi-App Ride-Hailing & Fleet Platform · `Google Play`
 > **Stack:** Flutter · Dart · Firebase (Firestore / RTDB / Cloud Functions) · Web
