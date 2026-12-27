@@ -4,10 +4,11 @@
 
 **Building open-source mobile & web software — Rust, Kotlin / Jetpack Compose, Flutter & JavaScript.**
 
-[![TypingTestGo](https://img.shields.io/badge/TypingTestGo-Live-18181b?style=flat-square)](https://typingtestgo.com)
-[![OpenChart](https://img.shields.io/badge/OpenChart-v1.0.0-18181b?style=flat-square)](https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0)
-[![Email](https://img.shields.io/badge/Email-fyarzoo%40gmail.com-18181b?style=flat-square)](mailto:fyarzoo@gmail.com)
-[![Location](https://img.shields.io/badge/India-IST-18181b?style=flat-square)](#)
+<p>
+  <a href="https://github.com/anisarzoo/OpenChart/releases/tag/v1.0.0"><strong>OpenChart v1.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="https://typingtestgo.com"><strong>TypingTestGo</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:fyarzoo@gmail.com">fyarzoo@gmail.com</a>
+</p>
 
 </div>
 
